@@ -33,17 +33,17 @@ Identifikasi minimal lima risiko kualitas, beri skor likelihood dan impact skala
 
 Likelihood – seberapa mungkin masalah terjadi?
 
-![Gambar dari dokumen asli](assets/03_Requirement_Risk_Register_image_1.png)
+![Gambar dari dokumen asli](../assets/P03_01.png)
 
 Impact – seberapa besar dampaknya?
 
-![Gambar dari dokumen asli](assets/03_Requirement_Risk_Register_image_2.png)
+![Gambar dari dokumen asli](../assets/P03_02.png)
 
 Rumus menghitung skor Risiko
 
 Gunakan rumus :
 
-![Gambar dari dokumen asli](assets/03_Requirement_Risk_Register_image_3.png)
+![Gambar dari dokumen asli](..assets/P03_03.png)
 
 Risiko: perhitungan SAW tidak sesuai rumus.
 
@@ -53,7 +53,7 @@ Impact = 5, artinya dampaknya sangat besar terhadap hasil pemeringkatan.
 
 Maka :
 
-![Gambar dari dokumen asli](assets/03_Requirement_Risk_Register_image.png)
+![Gambar dari dokumen asli](../assets/P03_04.png)
 
 Skor risikonya Adalah 15.
 
