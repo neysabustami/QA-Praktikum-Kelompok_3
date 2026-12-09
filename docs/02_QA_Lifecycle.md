@@ -6,7 +6,7 @@ Gambarkan secara ringkas alur SDLC atau proses perubahan aplikasi.
 
 SDLC merupakan singkatan dari Software Development Life Cycle, yaitu tahapan-tahapan yang dilalui dalam proses pembuatan sebuah aplikasi.
 
-![Gambar dari dokumen asli](assets/02_QA_Lifecycle_image.png)
+![Gambar dari dokumen asli](assets/P02_01.png)
 
 | Tahapan SDLC | Penerapan pada aplikasi |
 | --- | --- |
