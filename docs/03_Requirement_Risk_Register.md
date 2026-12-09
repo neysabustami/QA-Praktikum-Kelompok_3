@@ -43,7 +43,7 @@ Rumus menghitung skor Risiko
 
 Gunakan rumus :
 
-![Gambar dari dokumen asli](..assets/P03_03.png)
+![Gambar dari dokumen asli](../assets/P03_03.png)
 
 Risiko: perhitungan SAW tidak sesuai rumus.
 
